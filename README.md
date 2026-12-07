@@ -1,6 +1,6 @@
 # Axion Agent Studio
 
-Read `LICENSE`, `NOTICE.md`, and `MODEL_SOURCES.md` before using this companion. It contains runtime source and tests, with historical data and private deployment configuration excluded. The deployment instructions use an existing compatible GKE cluster. A fresh end-to-end Arm/GKE walkthrough remains pending; see `VALIDATION.md` for the checks completed so far.
+Read `LICENSE`, `NOTICE.md`, and `MODEL_SOURCES.md` before using this companion. It contains runtime source and tests, with historical data and private deployment configuration excluded. The deployment instructions use an existing compatible GKE cluster. A fresh Arm/GKE workflow and interactive checkout passed on December 7, 2026; see `VALIDATION.md` for the exact tested source, results, cleanup status and build-host limitation.
 
 The application uses hosted Gemini planning, three CPU-only local Gemma workers, and independent generated-code validation. The regular manager serves the UI and prepared shop. Backend and Frontend work concurrently; QA follows both; only accepted validation unlocks the changed checkout. The code supports the prepared shop's percentage-discount/free-delivery policy, not arbitrary repositories.
 
