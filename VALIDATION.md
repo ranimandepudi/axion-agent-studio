@@ -43,11 +43,13 @@ These digests identify test outputs, not public image download locations. Learne
 | Isolated validator probes | Three equivalent Linux runtime cases passed: accepted code/tests, excessive-output rejection and stopping nonterminating code; not a rerun of the original pytest suite |
 | Worker boundary probes | UID 10001, no mounted Kubernetes token, root-path write denied; bounded metadata/public HTTPS connection probes timed out; Pod specs independently confirmed read-only root filesystems and gVisor |
 | Workstation checks | Python 3.12.13: 411 passed, three Linux-only skips, 15 subtests passed; Node.js 22.23.5: syntax check and 76 tests passed |
-| Cleanup | Awaiting explicit approval to remove temporary cloud resources; evidence is exported locally |
+| Cleanup | Passed: run evidence exported; dedicated namespace and observer permissions removed; temporary cluster, four nodes, disks, network, image repository and build bucket removed; existing demo resources and shared permissions preserved |
 
 The browser's $121.00 mixed basket changed from $128.99 to $102.85, including $18.15 savings and free shipping. Two totes totaled $71.99; three totaled $89.59; four totaled $108.80; an empty basket remained zero. Monetary acceptance cases also checked one cent below, exactly at and one cent above both thresholds, multiple items/quantities and rounding.
 
 The live run took 147.89 seconds in this environment. This is one observed run, not a performance comparison, latency guarantee or reliability study. CPU percentages use declared Pod limits (6.5 cores per worker, 1 core for the manager), not VM capacities. Collection rows can repeat an underlying measurement; missing measurements must not be treated as zero. Validator and remote Gemini CPU are outside this sampled series. Isolation observations are bounded checks, not an exhaustive security audit. The prepared-shop workflow remains a teaching sample, not a general-purpose production coding service. Team/maintainer review and publication approval remain separate.
+
+Cleanup followed explicit authorization and verified resource identities before deletion. The temporary management-connection timeout resolved before the application cleanup; all deletion and post-cleanup checks passed. The bucket's existing seven-day soft-delete retention was preserved. Retained storage and ordinary build/log records may remain billable until expiration; this does not assert zero remaining cloud charges.
 
 Private deployment details, credentials, raw cloud inventories and generated run artifacts are excluded from this repository. The source and model/dependency licenses remain unchanged.
 
